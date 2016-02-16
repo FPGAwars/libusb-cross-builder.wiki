@@ -4,7 +4,7 @@
 
 ## Steps
 
-* Install the mingw GNU cross compiling tools
+* Install the [mingw](http://www.mingw.org/) GNU cross compiling tools
 
 
 * Clone the libusb github repo:
