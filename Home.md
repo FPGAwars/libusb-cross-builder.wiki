@@ -25,3 +25,8 @@ git clone https://github.com/libusb/libusb.git
 cd libusb
 ```
 
+* Prepare for building:
+```
+./autogen.sh
+```
+
