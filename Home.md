@@ -9,36 +9,36 @@
 sudo apt-get install mingw-w64
 ```
 
-* Create a temporal directory for cross-compiling:
+* **Create a temporal directory** for cross-compiling:
 ```
 mkdir cross
 cd cross
 ```
 
-* Clone the libusb github repo:
+* **Clone the libusb github repo**:
 ```
 git clone https://github.com/libusb/libusb.git
 ```
 
-* Enter into the libusb directory:
+* **Enter into the libusb** directory:
 ```
 cd libusb
 ```
 
-* Prepare for building:
+* **Prepare for building**:
 ```
 ./autogen.sh
 ```
 
-* Configure for cross-compilation:
+* **Configure for cross-compilation**:
 ```
 ./configure --build=x86-unknown-linux-gnu --host=i686-w64-mingw32 --target=i686-w64-mingw32 --prefix=$HOME/.win
 ```
-* Let's cross compile!
+* **Let's cross compile!**
 ```
 make
 ```
-* Install the library for cross-linking:
+* **Install the library for cross-linking:**
 ```
 make install
 ```
