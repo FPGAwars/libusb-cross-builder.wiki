@@ -34,4 +34,7 @@ cd libusb
 ```
 ./configure --build=x86-unknown-linux-gnu --host=i686-w64-mingw32 --target=i686-w64-mingw32 --prefix=$HOME/.win
 ```
-
+* Let's cross compile!
+```
+make
+```
