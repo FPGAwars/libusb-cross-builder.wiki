@@ -38,3 +38,11 @@ cd libusb
 ```
 make
 ```
+* Install the library for cross-linking:
+```
+make install
+```
+The library and the .h files will be copied to $HOME/.win. The directory structure created is:
+~./win  
+  bin:  
+    libusb-1.0.dll  
