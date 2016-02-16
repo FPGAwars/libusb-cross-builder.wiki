@@ -9,6 +9,12 @@
 sudo apt-get install mingw-w64
 ```
 
+* Create a temporal directory for cross-compiling:
+```
+mkdir cross
+cd cross
+```
+
 * Clone the libusb github repo:
 ```
 git clone https://github.com/libusb/libusb.git
