@@ -42,7 +42,7 @@ make
 ```
 make install
 ```
-The library and the .h files will be copied to **$HOME/.win ** 
+The library and the .h files will be copied to **$HOME/.win **  
 The **directory structure** created is:
 ```
 ~./win  
