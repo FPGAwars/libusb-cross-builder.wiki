@@ -19,3 +19,9 @@ cd cross
 ```
 git clone https://github.com/libusb/libusb.git
 ```
+
+* Enter into the libusb directory:
+```
+cd libusb
+```
+
