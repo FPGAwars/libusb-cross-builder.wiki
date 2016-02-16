@@ -46,14 +46,15 @@ The library and the .h files will be copied to $HOME/.win
 The directory structure created is:
 ```
 ~./win  
-  /bin  
-    libusb-1.0.dll  
-  /lib
-    libusb-1.0.a
-    libusb-1.0.dll.a
-    libusb-1.0.la
-    pkgconfig
-  /include
-     /libusb-1.0
-       libusb.h
+    /bin  
+        libusb-1.0.dll  
+    /lib
+        libusb-1.0.a
+        libusb-1.0.dll.a
+        libusb-1.0.la
+        /pkgconfig
+            libusb-1.0.pc
+    /include
+       /libusb-1.0
+           libusb.h
 ```
