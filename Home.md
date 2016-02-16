@@ -5,7 +5,9 @@
 ## Steps
 
 * Install the [mingw](http://www.mingw.org/) GNU cross compiling tools
-
+```
+sudo apt-get install mingw-w64
+```
 
 * Clone the libusb github repo:
 ```
