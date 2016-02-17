@@ -58,3 +58,6 @@ The **directory structure** created is:
        /libusb-1.0
            libusb.h
 ```
+
+# Compiling a program example
+
