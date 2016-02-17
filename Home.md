@@ -72,13 +72,17 @@ $ i686-w64-mingw32-gcc -o listdevs.exe listdevs.c -I$HOME/.win/include/libusb-1.
 ```
 The file **listdevs.exe** is generated. Note that it has been compiled **statically**, so that the .exe can be directly executed in windows without having to install the libusb library
 
-# Testing on Windows 7 (virtual machine)
+# Testing on Windows 7
+
+## Virtual Machine
 
 Copy the listdevs.exe on the Windows 7 virtual machine (or a real one). Open the **command line interface** and execute the file:
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-windows-test.png)
 
 When running on the **virtual machine**, the list of usb devices will be very small or even none
+
+## Real windows machine
 
 This is another screenshot of the program executed on a real windows 7 machine:
 
