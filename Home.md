@@ -82,4 +82,4 @@ When running on the **virtual machine**, the list of usb devices will be very sm
 
 This is another screenshot of the program executed on a real windows 7 machine:
 
-![]()
+![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-windows-test2.png)
