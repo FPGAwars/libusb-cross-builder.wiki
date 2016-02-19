@@ -12,13 +12,19 @@ It has been tested on a **Ubuntu 15.04** machine
 
 Follow these steps:
 
-* Clone the libusb-cross-builder repo:
+* **Clone the libusb-cross-builder repo**:
 
 ```
 $ git clone https://github.com/bqlabs/libusb-cross-builder.git
 ```
 
-The cross compilation can be done by two methods: automatic or manual
+* **Enter into the libusb-cross-builder directory**:
+
+```
+$ cd libusb-cross-builder
+```
+
+The cross compilation can be done by two methods: **automatic** or **manual**
 
 ## Automatic method: crossbuild.sh script:
 
