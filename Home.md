@@ -1,4 +1,4 @@
-# Libusb
+# Libusb Cross-builder
 
 [Libusb](http://libusb.info/) is a C library that provides **generic access** to USB devices. It is multiplatform (Linux, OS X, Windows, Android, OpenBSD...)
 
@@ -124,3 +124,13 @@ When running on the **virtual machine**, the list of usb devices will be very sm
 This is another screenshot of the program executed on a real windows 7 machine:
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-windows-test2.png)
+
+## Author
+
+* Juan González-Gómez (Obijuan)
+
+## License
+
+![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/bq-logo-cc-sa-small-150px.png)
+
+Licensed under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
