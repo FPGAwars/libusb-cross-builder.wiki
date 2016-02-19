@@ -4,9 +4,23 @@
 
 The source code is located in [this github repo](https://github.com/libusb/libusb)
 
-We will compiled it for Windows machines, from Linux computers, generating the libusb
+We will compiled it for Windows machines, from a Linux computer. The package **libusb-windows-1.tar.gz** will be generated (as well as a program example for testing)
 
-## Generating a package for windows, from a Linux computer
+# Cross-compiling the libusb library
+
+It has been tested on a **Ubuntu 15.04** machine
+
+Follow these steps:
+
+* Clone the libusb-cross-builder repo:
+
+```
+$ git clone https://github.com/bqlabs/libusb-cross-builder.git
+```
+
+The cross compilation can be done by two methods: automatic or manual
+
+## Automatic method: crossbuild.sh script:
 
 
 
