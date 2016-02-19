@@ -1,3 +1,9 @@
+# Libusb
+
+libusb is a C library that provides generic access to USB devices
+
+[Libusb](http://libusb.info/)
+
 # Notes on cross-compiling for windows
 
 * [Libusb github repo](https://github.com/libusb/libusb)
