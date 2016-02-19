@@ -1,12 +1,18 @@
 # Libusb
 
-libusb is a C library that provides generic access to USB devices
+[Libusb](http://libusb.info/) is a C library that provides **generic access** to USB devices. It is multiplatform (Linux, OS X, Windows, Android, OpenBSD...)
 
-[Libusb](http://libusb.info/)
+The source code is located in [this github repo](https://github.com/libusb/libusb)
+
+We will compiled it for Windows machines, from Linux computers, generating the libusb
+
+## Generating a package for windows, from a Linux computer
+
+
 
 # Notes on cross-compiling for windows
 
-* [Libusb github repo](https://github.com/libusb/libusb)
+All the steps performed by the packaging script are described bellow:
 
 ## Steps
 
@@ -66,6 +72,8 @@ The **directory structure** created is:
 ```
 
 # Compiling a program example
+
+Once the libusb is cross compiled, either using the crossbuild.sh script or doing it command by command, we will compile an example that uses this library to show all the USB devices
 
 * **Enter into the examples directory**
 ```
