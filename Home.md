@@ -26,15 +26,18 @@ $ cd libusb-cross-builder
 
 The cross compilation can be done by two methods: **automatic** or **manual**
 
-## Automatic method: crossbuild.sh script:
+## Automatic method: crossbuild.sh script
 
+This is the method normally used. Simply execute the **crossbuild.sh** script:
 
+```
+$ bash crossbuild.sh
+```
+After some time, the package **libusb-windows-1.tar.gz** will be generated in working directory
 
-# Notes on cross-compiling for windows
+## Manual method
 
-All the steps performed by the packaging script are described bellow:
-
-## Steps
+This method is mainly for debugging. All the steps performed by the packaging script are described bellow:
 
 * Install the [mingw](http://www.mingw.org/) GNU cross compiling tools
 ```
@@ -93,7 +96,7 @@ The **directory structure** created is:
 
 # Compiling a program example
 
-Once the libusb is cross compiled, either using the crossbuild.sh script or doing it command by command, we will compile an example that uses this library to show all the USB devices
+Once the **libusb is cross compiled**, either using the crossbuild.sh script or doing it manually, we will compile an example that uses this library to show all the USB devices
 
 * **Enter into the examples directory**
 ```
