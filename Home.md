@@ -1,3 +1,5 @@
+![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/logo-libusb.png)
+
 # Libusb Cross-builder
 
 [Libusb](http://libusb.info/) is a C library that provides **generic access** to USB devices. It is multiplatform (Linux, OS X, Windows, Android, OpenBSD...)
