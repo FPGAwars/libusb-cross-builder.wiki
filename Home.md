@@ -10,7 +10,7 @@ We will compiled it for Windows machines, from a Linux computer. The package **l
 
 # Cross-compiling the libusb library
 
-It has been tested on a **Ubuntu 15.04** machine
+It has been tested on a **Ubuntu 15.10** machine
 
 Follow these steps:
 
