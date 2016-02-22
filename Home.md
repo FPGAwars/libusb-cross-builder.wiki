@@ -92,7 +92,7 @@ The **directory structure** created is:
            libusb.h
 ```
 
-# Compiling a program example
+## Compiling a program example
 
 Once the **libusb is cross compiled**, either using the crossbuild.sh script or doing it manually, we will compile an example that uses this library to show all the USB devices
 
