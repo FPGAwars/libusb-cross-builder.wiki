@@ -26,16 +26,12 @@ $ git clone https://github.com/bqlabs/libusb-cross-builder.git
 $ cd libusb-cross-builder
 ```
 
-The cross compilation can be done by two methods: **automatic** or **manual**
-
-## Automatic method: crossbuild.sh script
-
-This is the method normally used. Simply execute the **crossbuild.sh** script:
+* **Execute the crossbuild.sh script**:
 
 ```
 $ bash crossbuild.sh
 ```
-After some time, the package **libusb-windows-1.tar.gz** will be generated in working directory
+After some time, the packages **libusb-windows-x.tar.gz**, **libusb-windows-x.zip** and ""listdevs-example-windows-3.zip** will be generated in the working directory
 
 ## Manual method
 
