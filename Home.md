@@ -103,7 +103,7 @@ cd examples
 * **Compile the listdev program**
 
 ```
-$ x86_64-w64-mingw32-gcc -o listdevs.exe listdevs.c -I $HOME/.win/include/libusb-1.0 -L $HOME/.win/libusb/lib -static -lusb-1.0
+$ x86_64-w64-mingw32-gcc -o listdevs.exe listdevs.c -I $HOME/.win/libusb/include/libusb-1.0 -L $HOME/.win/libusb/lib -static -lusb-1.0
 ```
 The file **listdevs.exe** is generated. Note that it has been compiled **statically**, so that the .exe can be directly executed in windows without having to install the libusb library
 
