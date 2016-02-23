@@ -14,6 +14,11 @@ It has been tested on a **Ubuntu 15.10** machine
 
 Follow these steps:
 
+* **Install the git client** (if you already do not have it):
+```
+$ sudo apt-get install git
+```
+
 * **Clone the libusb-cross-builder repo**:
 
 ```
