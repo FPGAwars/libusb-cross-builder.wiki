@@ -123,9 +123,17 @@ This is another screenshot of the program executed on a real windows 7 machine:
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-windows-test2.png)
 
+* [**2016/Feb/22**] Reported by **Carlos Díaz**. It works in Windows 10. Thanks for testing!
+
+![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/Listdevs-windows-10-test-carlos-diaz.png)
+
 ## Author
 
 * Juan González-Gómez (Obijuan)
+
+## Credits
+* **Pablo Clemente** (Paclema). Testing. Thanks! 
+* **Carlos Díaz**. Testing. Thanks!
 
 ## License
 
