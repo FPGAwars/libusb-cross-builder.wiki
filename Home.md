@@ -33,9 +33,10 @@ $ cd libusb-cross-builder
 
 * **Depending on the target platform, execute the corresponding build script**:
 
-|   Platform       |   Script
+|   Platform       |   Execute
 |------------------|------------
-| Windows 64 bits  |  $ bash _build-windows_x86_64.sh  _
+| Windows 64 bits  |  $ bash build-windows_x86_64.sh
+| Windows 32 bits  |  $ bash build-windows_i386.sh
 
 After some time, the packages **libusb-ARCH-x.tar.gz**, **libusb-ARCH-x.zip** and ""listdevs-example-ARCH-x.zip** will be generated in the **package directory** (where ARCH is the target platform and x the version)
 
