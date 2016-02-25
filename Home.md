@@ -139,6 +139,7 @@ This is another screenshot of the program executed on a real windows 7 machine (
 ## Credits
 * **Pablo Clemente** (Paclema). Testing. Thanks! 
 * **Carlos Díaz**. Testing. Thanks!
+* **Sebastián Gallardo**. Testing. Thanks!
 
 ## License
 
