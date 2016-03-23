@@ -79,11 +79,11 @@ This is another screenshot of the program executed on a real windows 7 machine (
 
 Two FPGA boards connected to the Ubuntu phone (using an USB hub)
 
-![]()
+![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-ubuntu-phone-2.jpg)
 
 What the listdev program shows:
 
-![]()
+![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-ubuntu-phone-1.png)
 
 ## Author
 
