@@ -38,6 +38,7 @@ $ cd libusb-cross-builder
 | Windows 64 bits  |  $ bash build-windows_x86_64.sh
 | Windows 32 bits  |  $ bash build-windows_i386.sh
 | Linux 32 bits    |  $ bash build-linux_i686.sh
+| Ubuntu Phone     |  $ bash build-ubuntu-phone_armhf.sh
 
 After some time, the packages **libusb-ARCH-x.tar.gz**, **libusb-ARCH-x.zip** and **listdevs-example-ARCH-x.zip** will be generated in the **package directory** (where ARCH is the target platform and x the version)
 
@@ -73,6 +74,9 @@ This is another screenshot of the program executed on a real windows 7 machine (
 * [**2016/Marzo/05**] Reported by **Eladio Delgado**. It works in Windows 8 - 64 bits. Thanks for testing!
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-testing-w8-Eladio-Delgado.png)
+
+## Testing on Ubuntu phone
+TODO
 
 ## Author
 
