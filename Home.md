@@ -77,7 +77,7 @@ This is another screenshot of the program executed on a real windows 7 machine (
 
 ## Testing on Ubuntu phone
 
-Two FPGA boards connected to the Ubuntu phone (using an USB hub)
+Two FPGA boards connected to the Ubuntu phone (using an USB hub): an Icestick and an IceZUM Alhambra
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-ubuntu-phone-2.jpg)
 
