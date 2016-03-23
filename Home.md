@@ -6,7 +6,7 @@
 
 The source code is located in [this github repo](https://github.com/libusb/libusb)
 
-We will compiled it for Windows machines, from a Linux computer. The package **libusb-windows-1.tar.gz** will be generated (as well as a program example for testing)
+We will compiled it for differente archs (Windows machines, Linux 32 bits, Ubuntu Phone...) from a Linux computer. The package **libusb-arch-x.tar.gz** will be generated (as well as a program example for testing)
 
 # Cross-compiling the libusb library
 
