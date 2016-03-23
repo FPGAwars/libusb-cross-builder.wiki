@@ -41,7 +41,7 @@ $ cd libusb-cross-builder
 
 After some time, the packages **libusb-ARCH-x.tar.gz**, **libusb-ARCH-x.zip** and **listdevs-example-ARCH-x.zip** will be generated in the **package directory** (where ARCH is the target platform and x the version)
 
-For cleaning just execute the same script with the target clean at the end. Ex:
+For cleaning just execute the same script with the **target clean** at the end. Ex:
 ```
 $ bash build-windows_x86_64.sh clean
 ```
