@@ -71,12 +71,19 @@ This is another screenshot of the program executed on a real windows 7 machine (
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-win7-32-Sebastian-gallardo.png)
 
-* [**2016/Marzo/05**] Reported by **Eladio Delgado**. It works in Windows 8 - 64 bits. Thanks for testing!
+* [**2016/March/05**] Reported by **Eladio Delgado**. It works in Windows 8 - 64 bits. Thanks for testing!
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-testing-w8-Eladio-Delgado.png)
 
 ## Testing on Ubuntu phone
-TODO
+
+Two FPGA boards connected to the Ubuntu phone (using an USB hub)
+
+![]()
+
+What the listdev program shows:
+
+![]()
 
 ## Author
 
