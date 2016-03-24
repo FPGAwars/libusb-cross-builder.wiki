@@ -69,7 +69,13 @@ This is another screenshot of the program executed on a real windows 7 (64 bits)
 
 * [**2016/Feb/26**] Reported by **Sebastian Gallardo**. It works in Windows 7, 32 bits. Thanks for testing!
 
+_Icestick NOT connected_
+
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-win7-32-Sebastian-gallardo.png)
+
+_Icestick connected:_
+
+![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-win7-32-Sebastian-gallardo-2.png)
 
 * [**2016/March/05**] Reported by **Eladio Delgado**. It works in Windows 8 - 64 bits. Thanks for testing!
 
