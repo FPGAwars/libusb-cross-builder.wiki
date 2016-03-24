@@ -59,11 +59,11 @@ When running on the **virtual machine**, the list of usb devices will be very sm
 
 ## Real windows machine
 
-This is another screenshot of the program executed on a real windows 7 machine (thanks to Pablo Clemente):
+This is another screenshot of the program executed on a real windows 7 (64 bits) machine (thanks to Pablo Clemente):
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-windows-test2.png)
 
-* [**2016/Feb/22**] Reported by **Carlos Díaz**. It works in Windows 10. Thanks for testing!
+* [**2016/Feb/22**] Reported by **Carlos Díaz**. It works in Windows 10 (64 bits). Thanks for testing!
 
 ![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/Listdevs-windows-10-test-carlos-diaz.png)
 
