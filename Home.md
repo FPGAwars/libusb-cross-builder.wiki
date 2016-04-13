@@ -1,4 +1,4 @@
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/logo-libusb.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/logo-libusb.png)
 
 # Libusb Cross-builder
 
@@ -22,7 +22,7 @@ $ sudo apt-get install git
 * **Clone the libusb-cross-builder repo**:
 
 ```
-$ git clone https://github.com/bqlabs/libusb-cross-builder.git
+$ git clone https://github.com/FPGAwars/libusb-cross-builder.git
 ```
 
 * **Enter into the libusb-cross-builder directory**:
@@ -53,7 +53,7 @@ $ bash build-windows_x86_64.sh clean
 
 Copy the listdevs.exe on the Windows 7 virtual machine (or a real one). Open the **command line interface** and execute the file:
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-windows-test.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/listdevs-windows-test.png)
 
 When running on the **virtual machine**, the list of usb devices will be very small or even none
 
@@ -61,35 +61,35 @@ When running on the **virtual machine**, the list of usb devices will be very sm
 
 This is another screenshot of the program executed on a real windows 7 (64 bits) machine (thanks to Pablo Clemente):
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-windows-test2.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/listdevs-windows-test2.png)
 
 * [**2016/Feb/22**] Reported by **Carlos Díaz**. It works in Windows 10 (64 bits). Thanks for testing!
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/Listdevs-windows-10-test-carlos-diaz.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/Listdevs-windows-10-test-carlos-diaz.png)
 
 * [**2016/Feb/26**] Reported by **Sebastian Gallardo**. It works in Windows 7, 32 bits. Thanks for testing!
 
 _Icestick NOT connected_
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-win7-32-Sebastian-gallardo.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/listdevs-win7-32-Sebastian-gallardo.png)
 
 _Icestick connected:_
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-win7-32-Sebastian-gallardo-2.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/listdevs-win7-32-Sebastian-gallardo-2.png)
 
 * [**2016/March/05**] Reported by **Eladio Delgado**. It works in Windows 8 - 64 bits. Thanks for testing!
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-testing-w8-Eladio-Delgado.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/listdevs-testing-w8-Eladio-Delgado.png)
 
 ## Testing on Ubuntu phone
 
 Two FPGA boards connected to the Ubuntu phone (using an USB hub): an Icestick and an IceZUM Alhambra
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-ubuntu-phone-2.jpg)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/listdevs-ubuntu-phone-2.jpg)
 
 What the listdev program shows:
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/listdevs-ubuntu-phone-1.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/listdevs-ubuntu-phone-1.png)
 
 ## Author
 
@@ -103,6 +103,6 @@ What the listdev program shows:
 
 ## License
 
-![](https://github.com/bqlabs/libusb-cross-builder/raw/master/doc/bq-logo-cc-sa-small-150px.png)
+![](https://github.com/FPGAwars/libusb-cross-builder/raw/master/doc/bq-logo-cc-sa-small-150px.png)
 
 Licensed under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
